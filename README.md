@@ -219,8 +219,8 @@ Published URL: (Your deployed link here)
 
 GitHub Repository:
 👉 https://github.com/ManojHubBuilds/product-showcase
-🎉 Completed By
 
+🎉 Completed By
 Manoj Gugulothu
 Full Stack Developer 
 
