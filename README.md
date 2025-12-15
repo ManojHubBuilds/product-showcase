@@ -215,7 +215,7 @@ npm start       ------------------------------- Runs on: http://localhost:3000
 
 
 📩 Submission Links
-Published URL: (Your deployed link here)
+Published URL: ( deployed link )
 
 GitHub Repository:
 👉 https://github.com/ManojHubBuilds/product-showcase
